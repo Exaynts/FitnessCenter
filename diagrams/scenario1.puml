@@ -1,0 +1,19 @@
+@startuml
+actor Администратор
+participant ":FitnessClub" as Club
+participant ":MemberService" as MS
+participant ":InMemoryMemberRepository" as Repo
+participant ":RegularMember" as Member
+
+Администратор -> Club : members()
+Club --> Администратор : memberService
+Администратор -> MS : addMember(member)
+
+MS -> Repo : save(member)
+activate Repo
+Repo --> MS : void
+deactivate Repo
+
+MS --> Администратор : void
+note right of Администратор: Клиент успешно добавлен в базу
+@enduml

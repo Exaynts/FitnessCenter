@@ -1,0 +1,131 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+
+package exceptions {
+    class FitnessClubException extends Exception
+    class MemberNotFoundException extends FitnessClubException
+    class TrainerNotAvailableException extends FitnessClubException
+    class InsufficientVisitsException extends FitnessClubException
+}
+
+package model {
+    abstract class Person {
+        - id: int
+        - fullName: String
+        + getId(): int
+        + getFullName(): String
+    }
+
+    abstract class Member extends Person {
+        - subscription: Subscription
+        + getSubscription(): Subscription
+    }
+
+    class RegularMember extends Member
+    class VipMember extends Member {
+        - personalManager: String
+        + getPersonalManager(): String
+    }
+
+    class Trainer extends Person {
+        - specialization: String
+        - schedule: Map<String, String>
+        - specializations: Set<String>
+        + isAvailable(day: String): boolean
+        + addToSchedule(day: String, time: String): void
+    }
+
+    class Subscription {
+        - type: SubscriptionType
+        - startDate: LocalDate
+        - endDate: LocalDate
+        - visitsUsed: int
+        + registerVisit(): void
+        + isExpired(): boolean
+    }
+
+    enum SubscriptionType {
+        BASIC
+        STANDARD
+        VIP
+    }
+
+    class Schedule {
+        - weeklySchedule: Map<String, List<Workout>>
+        + addWorkout(day: String, workout: Workout): void
+        + getFullSchedule(): Map<String, List<Workout>>
+    }
+
+    class Visit {
+        - member: Member
+        - workout: Workout
+        - visitTime: LocalDateTime
+    }
+}
+
+package workout {
+    abstract class Workout {
+        - type: String
+        - durationMinutes: int
+        - difficulty: WorkoutDifficulty
+        - trainer: Trainer
+        + calculateCaloriesBurned(): double
+    }
+    class CardioWorkout extends Workout
+    class StrengthWorkout extends Workout
+    class YogaWorkout extends Workout
+
+    interface WorkoutDifficulty {
+        + getDisplayName(): String
+        + getCardioMultiplier(): double
+        + getStrengthMultiplier(): double
+    }
+}
+
+package workout.difficulty {
+    class EasyDifficulty implements WorkoutDifficulty
+    class MediumDifficulty implements WorkoutDifficulty
+    class HardDifficulty implements WorkoutDifficulty
+}
+
+package repository {
+    interface MemberRepository
+    class InMemoryMemberRepository implements MemberRepository
+    interface TrainerRepository
+    class InMemoryTrainerRepository implements TrainerRepository
+}
+
+package service {
+    class MemberService
+    class TrainerService
+    class ScheduleService
+    class AttendanceService
+}
+
+package club {
+    class FitnessClub {
+        + members(): MemberService
+        + trainers(): TrainerService
+        + schedule(): ScheduleService
+        + attendance(): AttendanceService
+    }
+}
+
+' --- Связи ---
+Member "1" *-- "1" Subscription : имеет >
+Subscription "1" --> "1" SubscriptionType : тип >
+Workout "0..*" --> "1" WorkoutDifficulty : сложность >
+Workout "0..*" --> "1" Trainer : ведет >
+
+FitnessClub "1" *-- "1" MemberService
+FitnessClub "1" *-- "1" TrainerService
+FitnessClub "1" *-- "1" ScheduleService
+FitnessClub "1" *-- "1" AttendanceService
+
+MemberService "1" --> "1" MemberRepository
+TrainerService "1" --> "1" TrainerRepository
+ScheduleService "1" *-- "1" Schedule
+AttendanceService "1" o-- "0..*" Visit
+
+@enduml

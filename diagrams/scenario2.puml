@@ -1,0 +1,27 @@
+@startuml
+actor Администратор
+participant ":FitnessClub" as Club
+participant ":ScheduleService" as SS
+participant ":Trainer" as T
+participant ":Schedule" as S
+
+Администратор -> Club : schedule()
+Club --> Администратор : scheduleService
+Администратор -> SS : scheduleWorkout(day, workout)
+
+SS -> T : isAvailable(day)
+activate T
+T --> SS : boolean
+deactivate T
+
+alt Тренер занят [isAvailable == false]
+    SS --> Администратор : TrainerNotAvailableException
+else Тренер свободен [isAvailable == true]
+    SS -> T : addToSchedule(day, time)
+    SS -> S : addWorkout(day, workout)
+    activate S
+    S --> SS : void
+    deactivate S
+    SS --> Администратор : void
+end
+@enduml

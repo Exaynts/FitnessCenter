@@ -1,0 +1,47 @@
+@startuml
+skinparam componentStyle rectangle
+
+' --- Слой Presentation ---
+package "Presentation" {
+    [FitnessUI] as UI
+}
+
+' --- Слой Service ---
+package "Service" {
+    [MemberManagement] as MM
+    [TrainingManagement] as TM
+}
+
+' --- Слой Repository ---
+package "Persistence (Repository)" {
+    [MemberRepositoryImpl] as MRI
+    [TrainerRepositoryImpl] as TRI
+}
+
+' --- Интерфейсы (Предоставляемые API) ---
+interface "MemberService API" as MSAPI
+interface "Schedule & Attendance API" as TMAPI
+interface "MemberRepository API" as MRAPI
+interface "TrainerRepository API" as TRAPI
+
+' --- Связи (Реализация интерфейсов) ---
+MM .up.|> MSAPI
+TM .up.|> TMAPI
+MRI .up.|> MRAPI
+TRI .up.|> TRAPI
+
+' --- Связи (Требуемые зависимости) ---
+UI ..> MSAPI : requires
+UI ..> TMAPI : requires
+
+MM ..> MRAPI : requires
+TM ..> TRAPI : requires
+TM ..> MRAPI : requires
+
+' --- Зависимость от домена (все слои используют сущности) ---
+MM ..> Domain : uses
+TM ..> Domain : uses
+MRI ..> Domain : uses
+TRI ..> Domain : uses
+
+@enduml

@@ -1,0 +1,32 @@
+@startuml
+actor Администратор
+participant ":FitnessClub" as Club
+participant ":AttendanceService" as AS
+participant ":Member" as M
+participant ":Subscription" as Sub
+participant ":Visit" as V
+
+Администратор -> Club : attendance()
+Club --> Администратор : attendanceService
+Администратор -> AS : registerAttendance(member, workout)
+
+AS -> M : getSubscription()
+activate M
+M --> AS : subscription
+deactivate M
+
+AS -> Sub : registerVisit()
+activate Sub
+alt Лимит исчерпан или просрочен
+    Sub --> AS : InsufficientVisitsException
+    AS --> Администратор : Ошибка (Исключение)
+else Есть доступ
+    Sub --> AS : void
+    deactivate Sub
+    AS -> V : <<create>> Visit(member, workout, now)
+    activate V
+    V --> AS : visit
+    deactivate V
+    AS --> Администратор : void
+end
+@enduml

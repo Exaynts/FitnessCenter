@@ -1,0 +1,52 @@
+@startuml
+skinparam packageStyle rectangle
+
+package "src" {
+
+    package "presentation" {
+        [FitnessController]
+    }
+
+    package "service" {
+        [MemberService]
+        [TrainerService]
+        [ScheduleService]
+        [AttendanceService]
+    }
+
+    package "repository" {
+        [MemberRepository]
+        [TrainerRepository]
+        [InMemoryMemberRepository]
+        [InMemoryTrainerRepository]
+    }
+
+    package "domain" {
+        [Member]
+        [Trainer]
+        [Workout]
+        [Subscription]
+        [Visit]
+        [Person]
+    }
+
+    package "config" {
+        [AppConfig]
+    }
+}
+
+' Зависимости между слоями (направлены строго вниз)
+presentation --> service
+service --> repository
+service --> domain
+repository --> domain
+
+' Слой конфигурации (сборка зависимостей)
+config ..> presentation : injects >
+config ..> service : injects >
+config ..> repository : injects >
+
+' Примечание: для соблюдения правила ацикличности (ADP)
+' слой config не должен импортироваться другими слоями.
+
+@enduml
