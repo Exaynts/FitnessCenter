@@ -1,6 +1,6 @@
-package main.java.repository;
+package repository;
 
-import main.java.model.Trainer;
+import model.Trainer;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;

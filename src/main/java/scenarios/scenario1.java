@@ -1,12 +1,12 @@
-package main.java.scenarios;
+package scenarios;
 
-import main.java.config.AppConfig;
-import main.java.presentation.FitnessController;
-import main.java.model.Member;
-import main.java.model.RegularMember;
-import main.java.model.Subscription;
-import main.java.model.SubscriptionType;
-import main.java.exceptions.MemberNotFoundException;
+import config.AppConfig;
+import exceptions.MemberNotFoundException;
+import model.Member;
+import model.RegularMember;
+import model.Subscription;
+import model.SubscriptionType;
+import presentation.FitnessController;
 
 import java.time.LocalDate;
 

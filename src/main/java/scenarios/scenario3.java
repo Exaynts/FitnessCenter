@@ -1,12 +1,12 @@
-package main.java.scenarios;
+package scenarios;
 
-import main.java.config.AppConfig;
-import main.java.presentation.FitnessController;
-import main.java.model.*;
-import main.java.workout.CardioWorkout;
-import main.java.workout.Workout;
-import main.java.workout.difficulty.EasyDifficulty;
-import main.java.exceptions.InsufficientVisitsException;
+import config.AppConfig;
+import exceptions.InsufficientVisitsException;
+import model.*;
+import presentation.FitnessController;
+import workout.CardioWorkout;
+import workout.Workout;
+import workout.difficulty.EasyDifficulty;
 
 import java.time.LocalDate;
 import java.util.List;

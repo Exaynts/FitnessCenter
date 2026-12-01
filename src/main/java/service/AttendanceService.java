@@ -1,9 +1,10 @@
-package main.java.service;
+package service;
 
-import main.java.model.Member;
-import main.java.model.Visit;
-import main.java.workout.Workout;
-import main.java.exceptions.InsufficientVisitsException;
+import exceptions.InsufficientVisitsException;
+import model.Member;
+import model.Visit;
+import workout.Workout;
+
 import java.time.LocalDateTime;
 import java.util.*;
 

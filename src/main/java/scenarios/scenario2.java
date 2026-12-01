@@ -1,16 +1,16 @@
-package main.java.scenarios;
+package scenarios;
 
-import main.java.config.AppConfig;
-import main.java.presentation.FitnessController;
-import main.java.model.Trainer;
-import main.java.workout.CardioWorkout;
-import main.java.workout.Workout;
-import main.java.workout.WorkoutDifficulty;
-import main.java.workout.difficulty.MediumDifficulty;
-import main.java.exceptions.TrainerNotAvailableException;
+import config.AppConfig;
+import exceptions.TrainerNotAvailableException;
+import model.Trainer;
+import presentation.FitnessController;
+import workout.CardioWorkout;
+import workout.Workout;
+import workout.WorkoutDifficulty;
+import workout.difficulty.MediumDifficulty;
 
-import java.util.Map;
 import java.util.List;
+import java.util.Map;
 
 public class scenario2 {
     public static void main(String[] args) {

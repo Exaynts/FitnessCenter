@@ -1,7 +1,7 @@
-package main.java.model;
+package model;
 
 import java.util.*;
-import main.java.exceptions.TrainerNotAvailableException;
+import exceptions.TrainerNotAvailableException;
 
 // Класс Trainer
 public class Trainer extends Person {

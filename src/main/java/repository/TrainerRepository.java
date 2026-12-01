@@ -1,6 +1,7 @@
-package main.java.repository;
+package repository;
 
-import main.java.model.Trainer;
+import model.Trainer;
+
 import java.util.List;
 
 public interface TrainerRepository {

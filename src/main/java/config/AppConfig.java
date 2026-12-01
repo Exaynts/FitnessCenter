@@ -1,8 +1,8 @@
-package main.java.config;
+package config;
 
-import main.java.presentation.FitnessController;
-import main.java.repository.*;
-import main.java.service.*;
+import presentation.FitnessController;
+import repository.*;
+import service.*;
 
 // Сборщик приложения. Читает внешний профиль конфигурации перед созданием графа зависимостей.
 public class AppConfig {

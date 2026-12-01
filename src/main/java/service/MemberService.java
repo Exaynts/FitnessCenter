@@ -1,8 +1,9 @@
-package main.java.service;
+package service;
 
-import main.java.model.Member;
-import main.java.repository.MemberRepository;
-import main.java.exceptions.MemberNotFoundException;
+import exceptions.MemberNotFoundException;
+import model.Member;
+import repository.MemberRepository;
+
 import java.util.List;
 
 public class MemberService {

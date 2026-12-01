@@ -1,4 +1,4 @@
-package main.java.model;
+package model;
 
 import java.time.LocalDate;
 
@@ -32,12 +32,12 @@ public class Subscription {
         return type.getMaxVisits() - visitsUsed;
     }
 
-    public void registerVisit() throws main.java.exceptions.InsufficientVisitsException {
+    public void registerVisit() throws exceptions.InsufficientVisitsException {
         if (isExpired()) {
-            throw new main.java.exceptions.InsufficientVisitsException("Срок действия абонемента истек!");
+            throw new exceptions.InsufficientVisitsException("Срок действия абонемента истек!");
         }
         if (visitsUsed >= type.getMaxVisits()) {
-            throw new main.java.exceptions.InsufficientVisitsException(
+            throw new exceptions.InsufficientVisitsException(
                     "Исчерпан лимит посещений для абонемента \"" + type.getDisplayName() + "\"");
         }
         visitsUsed++;

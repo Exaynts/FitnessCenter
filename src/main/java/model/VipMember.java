@@ -1,4 +1,4 @@
-package main.java.model;
+package model;
 
 public class VipMember extends Member {
     private final String personalManager;

@@ -1,4 +1,4 @@
-package main.java.model;
+package model;
 
 public enum SubscriptionType {
     BASIC("Базовый", 10),

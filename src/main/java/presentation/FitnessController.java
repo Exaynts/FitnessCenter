@@ -1,11 +1,11 @@
-package main.java.presentation;
+package presentation;
 
-import main.java.model.Member;
-import main.java.model.Trainer;
-import main.java.model.Visit;
-import main.java.service.*;
-import main.java.workout.Workout;
-import main.java.exceptions.*;
+import exceptions.*;
+import model.Member;
+import model.Trainer;
+import model.Visit;
+import service.*;
+import workout.Workout;
 
 import java.util.List;
 import java.util.Map;

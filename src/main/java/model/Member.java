@@ -1,4 +1,4 @@
-package main.java.model;
+package model;
 
 public abstract class Member extends Person {
     private Subscription subscription; // Теперь вместо типа и счетчика храним объект

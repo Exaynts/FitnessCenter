@@ -1,6 +1,7 @@
-package main.java.repository;
+package repository;
 
-import main.java.model.Member;
+import model.Member;
+
 import java.util.List;
 
 // Интерфейс для хранения участников

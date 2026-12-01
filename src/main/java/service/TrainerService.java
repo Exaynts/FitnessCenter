@@ -1,8 +1,9 @@
-package main.java.service;
+package service;
 
-import main.java.model.Trainer;
-import main.java.repository.TrainerRepository;
-import main.java.exceptions.FitnessClubException;
+import exceptions.FitnessClubException;
+import model.Trainer;
+import repository.TrainerRepository;
+
 import java.util.ArrayList;
 import java.util.List;
 

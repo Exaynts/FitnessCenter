@@ -1,8 +1,9 @@
-package main.java.service;
+package service;
 
-import main.java.model.Schedule;
-import main.java.workout.Workout;
-import main.java.exceptions.TrainerNotAvailableException;
+import exceptions.TrainerNotAvailableException;
+import model.Schedule;
+import workout.Workout;
+
 import java.util.List;
 import java.util.Map;
 

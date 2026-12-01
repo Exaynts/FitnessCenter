@@ -1,12 +1,8 @@
+import config.AppConfig;
+import presentation.FitnessController;
+
 import java.time.LocalDate;
 import java.util.List;
-
-import main.java.config.AppConfig;
-import main.java.presentation.FitnessController;
-import main.java.model.*;
-import main.java.workout.*;
-import main.java.workout.difficulty.*;
-import main.java.exceptions.*;
 
 // Точка входа программы
 public class FitnessCenter {

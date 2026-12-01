@@ -1,6 +1,6 @@
-package main.java.model;
+package model;
 
-import main.java.workout.Workout;
+import workout.Workout;
 import java.time.LocalDateTime;
 
 public class Visit {
