@@ -14,9 +14,9 @@ public class ArchitectureTest {
     @Test
     void domainShouldNotDependOnOtherLayers() {
         ArchRule rule = noClasses()
-                .that().resideInAnyPackage("..model..", "..workout..")
+                .that().resideInAnyPackage("..main.java.model..", "..main.java.workout..")
                 .should().dependOnClassesThat()
-                .resideInAnyPackage("..service..", "..repository..", "..presentation..", "..config..")
+                .resideInAnyPackage("..main.java.service..", "..main.java.repository..", "..main.java.presentation..", "..main.java.config..")
                 .allowEmptyShould(true); // Разрешаем, если вдруг пакет пустой
 
         rule.check(classes);
@@ -25,9 +25,9 @@ public class ArchitectureTest {
     @Test
     void repositoryShouldNotDependOnServiceOrPresentation() {
         ArchRule rule = noClasses()
-                .that().resideInAPackage("..repository..")
+                .that().resideInAPackage("..main.java.repository..")
                 .should().dependOnClassesThat()
-                .resideInAnyPackage("..service..", "..presentation..")
+                .resideInAnyPackage("..main.java.service..", "..main.java.presentation..")
                 .allowEmptyShould(true);
 
         rule.check(classes);
@@ -36,9 +36,9 @@ public class ArchitectureTest {
     @Test
     void serviceShouldNotDependOnPresentation() {
         ArchRule rule = noClasses()
-                .that().resideInAPackage("..service..")
+                .that().resideInAPackage("..main.java.service..")
                 .should().dependOnClassesThat()
-                .resideInAPackage("..presentation..")
+                .resideInAPackage("..main.java.presentation..")
                 .allowEmptyShould(true);
 
         rule.check(classes);

@@ -1,0 +1,72 @@
+@startuml
+skinparam componentStyle rectangle
+skinparam node {
+    BackgroundColor #F8F9FA
+    BorderColor #2C3E50
+    FontColor #2C3E50
+}
+
+
+' 1. КЛИЕНТСКИЕ УСТРОЙСТВА (Уровень взаимодействия с пользователем)
+
+node "Смартфон клиента" <<device>> {
+    node "ОС Android / iOS" <<executionEnvironment>> {
+        node "Мобильный браузер / WebView" <<executionEnvironment>> {
+            artifact "mobile-app.html" <<artifact>>
+        }
+    }
+}
+
+node "ПК администратора (Ресепшен)" <<device>> {
+    node "ОС Windows" <<executionEnvironment>> {
+        node "Веб-браузер" <<executionEnvironment>> {
+            artifact "admin-panel.html" <<artifact>>
+        }
+    }
+}
+
+' 2. АППАРАТНОЕ ОБОРУДОВАНИЕ КЛУБА
+
+node "Турникет на входе" <<device>> {
+    node "Встроенное ПО контроллера" <<executionEnvironment>> {
+        artifact "turnstile-controller.bin" <<artifact>>
+    }
+}
+
+' 3. СЕРВЕРНАЯ ИНФРАСТРУКТУРА (Backend)
+
+node "Сервер фитнес-клуба" <<device>> {
+    node "ОС Linux" <<executionEnvironment>> {
+        node "JVM 17" <<executionEnvironment>> {
+            ' Здесь запускается наш Java-код из ЛР 7
+            artifact "fitness-app.jar" <<artifact>> #LightBlue
+        }
+    }
+}
+
+node "Сервер баз данных" <<device>> {
+    node "ОС Linux" <<executionEnvironment>> {
+        node "СУБД PostgreSQL" <<executionEnvironment>> {
+            artifact "fitness_db" <<artifact>> #LightGreen
+        }
+    }
+}
+
+node "JVM 17" <<executionEnvironment>> {
+    artifact "fitness-app.jar" <<artifact>>
+    artifact "application.properties" <<artifact>>
+}
+
+' 4. КАНАЛЫ СВЯЗИ (Communication Paths) с указанием протоколов
+
+' Клиенты обращаются к серверу приложений по защищенному протоколу
+"Мобильный браузер / WebView" -down- "JVM 17" : <<HTTPS>>
+"Веб-браузер" -down- "JVM 17" : <<HTTPS>>
+
+' Турникет общается с сервером для валидации карты
+"Встроенное ПО контроллера" -right- "JVM 17" : <<TCP/IP>>
+
+' Сервер приложений обращается к базе данных для чтения/записи
+"JVM 17" -right- "СУБД PostgreSQL" : <<TCP/IP (JDBC)>>
+
+@enduml

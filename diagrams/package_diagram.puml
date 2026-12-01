@@ -47,6 +47,6 @@ config ..> service : injects >
 config ..> repository : injects >
 
 ' Примечание: для соблюдения правила ацикличности (ADP)
-' слой config не должен импортироваться другими слоями.
+' слой main.java.config не должен импортироваться другими слоями.
 
 @enduml

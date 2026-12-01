@@ -1,0 +1,32 @@
+{
+  "members": [
+    {
+      "id": 101,
+      "fullName": "Иван Петров",
+      "role": "RegularMember",
+      "subscription": {
+        "type": "BASIC",
+        "startDate": "2026-12-01",
+        "endDate": "2027-01-01"
+      }
+    },
+    {
+      "id": 102,
+      "fullName": "Анна Сидорова",
+      "role": "VipMember",
+      "personalManager": "Елена Менеджер",
+      "subscription": {
+        "type": "VIP",
+        "startDate": "2026-12-01",
+        "endDate": "2027-12-01"
+      }
+    }
+  ],
+  "trainers": [
+    {
+      "id": 1,
+      "fullName": "Алексей Смирнов",
+      "specialization": "Кардио"
+    }
+  ]
+}
