@@ -1,6 +1,6 @@
-package main.java.workout.difficulty;
+package workout.difficulty;
 
-import main.java.workout.WorkoutDifficulty;
+import workout.WorkoutDifficulty;
 
 public class MediumDifficulty implements WorkoutDifficulty {
     public String getDisplayName() { return "Средний"; }

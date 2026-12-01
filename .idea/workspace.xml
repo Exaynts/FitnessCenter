@@ -5,34 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="054fee37-c247-483c-99cb-d0c5d8163a64" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gigaide/gigaide.properties" beforeDir="false" afterPath="$PROJECT_DIR$/.gigaide/gigaide.properties" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/lab4.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/FitnessCenter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/FitnessCenter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/config/AppConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/config/AppConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/config/ConfigLoader.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/config/ConfigLoader.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/Member.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Member.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/Person.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Person.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/RegularMember.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/RegularMember.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/Schedule.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Schedule.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/model/Subscription.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Subscription.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/SubscriptionType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/SubscriptionType.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/Trainer.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Trainer.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/VipMember.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/VipMember.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/model/Visit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/model/Visit.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/presentation/FitnessController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/presentation/FitnessController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/repository/InMemoryMemberRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/repository/InMemoryMemberRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/repository/InMemoryTrainerRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/repository/InMemoryTrainerRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/repository/MemberRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/repository/MemberRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/repository/TrainerRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/repository/TrainerRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/scenarios/scenario1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/scenarios/scenario1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/scenarios/scenario2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/scenarios/scenario2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/scenarios/scenario3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/scenarios/scenario3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/service/AttendanceService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/service/AttendanceService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/service/MemberService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/service/MemberService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/service/ScheduleService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/service/ScheduleService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/service/TrainerService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/service/TrainerService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/workout/CardioWorkout.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/workout/CardioWorkout.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/workout/StrengthWorkout.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/workout/StrengthWorkout.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/workout/Workout.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/workout/Workout.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/workout/WorkoutDifficulty.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/workout/WorkoutDifficulty.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/workout/YogaWorkout.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/workout/YogaWorkout.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/workout/difficulty/EasyDifficulty.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/workout/difficulty/EasyDifficulty.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/workout/difficulty/HardDifficulty.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/workout/difficulty/HardDifficulty.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/workout/difficulty/MediumDifficulty.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/workout/difficulty/MediumDifficulty.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,21 +33,22 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.FitnessCenter.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.ArchitectureTest.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.fitness-center [test].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Jamushka/IdeaProjects/FitnessCenter/pom.xml&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.FitnessCenter.executor": "Run",
+    "JUnit.ArchitectureTest.executor": "Run",
+    "Maven.fitness-center [compile].executor": "Run",
+    "Maven.fitness-center [test].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "C:/Users/Jamushka/IdeaProjects/FitnessCenter/pom.xml",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
       <recent name="" />

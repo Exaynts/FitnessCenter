@@ -1,6 +1,6 @@
-package main.java.workout;
+package workout;
 
-import main.java.model.Trainer;
+import model.Trainer;
 
 // Класс Workout
 public abstract class Workout {

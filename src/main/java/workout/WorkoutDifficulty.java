@@ -1,4 +1,4 @@
-package main.java.workout;
+package workout;
 
 public interface WorkoutDifficulty {
     String getDisplayName();

@@ -1,6 +1,6 @@
-package main.java.workout;
+package workout;
 
-import main.java.model.Trainer;
+import model.Trainer;
 
 public class StrengthWorkout extends Workout {
     public StrengthWorkout(String type, int duration, WorkoutDifficulty diff, Trainer trainer) {

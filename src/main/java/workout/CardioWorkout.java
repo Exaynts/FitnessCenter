@@ -1,4 +1,4 @@
-package main.java.workout;
+package workout;
 
 public class CardioWorkout extends Workout {
     public CardioWorkout(String type, int duration, WorkoutDifficulty diff, main.java.model.Trainer trainer) {

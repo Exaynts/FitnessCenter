@@ -1,6 +1,7 @@
 package model;
 
 import java.time.LocalDate;
+import exceptions.*;
 
 public class Subscription {
     private final SubscriptionType type;

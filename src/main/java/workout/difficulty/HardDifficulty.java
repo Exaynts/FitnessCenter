@@ -1,6 +1,6 @@
-package main.java.workout.difficulty;
+package workout.difficulty;
 
-import main.java.workout.WorkoutDifficulty;
+import workout.WorkoutDifficulty;
 
 public class HardDifficulty implements WorkoutDifficulty {
     public String getDisplayName() { return "Сложный"; }
